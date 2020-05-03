@@ -21,14 +21,14 @@ The same works for all of them. You can  practice by yourself choosing a random 
 We'll use the outer circle/layer as the starting point. This time adding object X. We will design the rules as we go along based on what we already know about the game. We start with the outer layer and we simply insert X, the sixth object. 
 
 <p float="left">
-<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/rock_paper1.png"/>
-<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.0.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/rock_paper1.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.0.png"/>
 <\p>
 
 Then we try to create the other links:
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/dark_bang6.2.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus1_2L.gif/>
+<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/dark_bang6.2.png"/>
+<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus1_2L.gif/>
 <\p>
 
 Sheldon's game has a pentagram (5 corners) in the middle whilst the improvised game has a hexagram (6 corners). A pattern can be spotted but we are not done. Whilst Sheldon's game has 5 object and all the links between them (4 each) are satisfied, the improvised game has 6 objects and only 4 links per object. Each object needs one additional link:
