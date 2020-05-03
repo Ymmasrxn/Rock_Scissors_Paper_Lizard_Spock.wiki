@@ -21,8 +21,8 @@ The same works for all of them. You can  practice by yourself choosing a random 
 We'll use the outer circle/layer as the starting point. This time adding object X. We will design the rules as we go along based on what we already know about the game. We start with the outer layer and we simply insert X, the sixth object. 
 
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/rock_paper1.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.0.png"/>
+<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/rock_paper1.png"/>
+<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.0.png"/>
 <\p>
 
 Then we try to create the other links:
