@@ -5,7 +5,7 @@
 Firstly we all know how it works. As Sheldon explained it:
 
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/rules.png"/>
+<img width="350" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/rules.png"/>
 <img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/big_bang.gif"/>
 <\p>
 
