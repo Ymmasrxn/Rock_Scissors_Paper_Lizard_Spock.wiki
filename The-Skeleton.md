@@ -27,15 +27,15 @@ We'll use the outer circle/layer as the starting point. This time adding object 
 
 Then we try to create the other links:
 <p float="left">
-<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/dark_bang6.2.png"/>
-<img width="200" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus1_2L.gif/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/dark_bang6.2.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus1_2L.gif/>
 <\p>
 
 Sheldon's game has a pentagram (5 corners) in the middle whilst the improvised game has a hexagram (6 corners). A pattern can be spotted but we are not done. Whilst Sheldon's game has 5 object and all the links between them (4 each) are satisfied, the improvised game has 6 objects and only 4 links per object. Each object needs one additional link:
 
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.2.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus1_3L.gif/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.2.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus1_3L.gif/>
 <\p>
 
 Notice that the pics are simplified. The direction of the arrow can be easily inferred. The skeleton of the game must be explained first. 
@@ -45,26 +45,26 @@ Notice that the pics are simplified. The direction of the arrow can be easily in
 
 Similarly we start with the outer layer inserting the 7th object:
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.0.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2.0.png/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus1.0.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2.0.png/>
 <\p>
 
 The star in the middle is added. This time it has 7 corners: a heptagram.
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus2.1.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2_2L.gif/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus2.1.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2_2L.gif/>
 <\p>
 
 Now there are 7 objects with 4 links each. They each miss 2 links:
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus2.2.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2_3L1.gif/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus2.2.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2_3L1.gif/>
 <\p>
 
 That was just for one object. Let's fill in:
 <p float="left">
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus2.7.png"/>
-<img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2_3L2.gif/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/plus2.7.png"/>
+<img width="300" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/"plus2_3L2.gif/>
 <\p>
 
 Now we have 7 objects with 6 links each (3 wins and 3 loses). The game can be played! This was The Skeleton of the game. Replace X or Y with nerdy characters or what not and the links with activities. 
