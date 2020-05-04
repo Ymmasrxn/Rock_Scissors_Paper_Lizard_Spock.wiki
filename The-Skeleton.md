@@ -9,7 +9,8 @@ Firstly we all know how it works. As Sheldon explained it:
 <img width="400" src="https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/blob/master/Figures/big_bang.gif"/>
 <\p>
 
-We can see them as 5 objects. Each object has to satisfy 4 different links. No two objects can have a missing link (n objects, n-1 links).
+We can see them as 5 objects. Each object has to satisfy 4 different links. A link cannot miss from two objects (n objects, n-1 links). 
+
 ***
 **Example.** Scissors: Spock smashes scissors; Rock crushes scissors; Scissors cuts paper; Scissors decapitates lizard.
 [Look here!](https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/wiki/Practice!)
