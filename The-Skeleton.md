@@ -11,7 +11,8 @@ Firstly we all know how it works. As Sheldon explained it:
 
 We can see them as 5 objects. Each object has to satisfy 4 different links. No two objects can have a missing link (n objects, n-1 links).
 ***
-**Example.** scissors: Spock smashes scissors; Rock crushes scissors; Scissors cuts paper; Scissors decapitates lizard.
+**Example.** Scissors: Spock smashes scissors; Rock crushes scissors; Scissors cuts paper; Scissors decapitates lizard.
+[Look here!](https://github.com/Ymmasrxn/Rock_Scissors_Paper_Lizard_Spock/wiki/Practice!)
 
 The same works for all of them. You can  practice by yourself choosing a random one (try rock!). Each one is going to have 2 loses and 2 wins. No matter what object you choose, chances of you losing or wining are equal. However imagine that we have 6 objects. Then each object will have 5 links (2 wins and 3 loses). The game can't be played. It is a fun exercise. Let's see!
 
